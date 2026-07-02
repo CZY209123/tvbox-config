@@ -1,0 +1,77 @@
+{
+  "wallpaper": "https://picsum.photos/1920/1080?random=1",
+  "homepage": "推荐",
+  "sites": [
+    {
+      "key": "爱物及享",
+      "name": "公众号：爱物及享",
+      "type": 1,
+      "api": "https://heimuer.ggff.net/api.php/tvbox",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "饭太硬",
+      "name": "饭太硬",
+      "type": 1,
+      "api": "http://www.饭太硬.com/tv",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "肥猫",
+      "name": "肥猫",
+      "type": 1,
+      "api": "http://我不是.肥猫.live",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "OK影视",
+      "name": "OK影视",
+      "type": 1,
+      "api": "http://ok321.top/tv",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "王二小",
+      "name": "王二小放牛娃",
+      "type": 1,
+      "api": "http://tvbox.王二小放牛娃.top",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ],
+  "lives": [
+    {
+      "group": "直播",
+      "channels": [
+        {
+          "name": "央视一套",
+          "url": "https://cctv1.com/hd"
+        }
+      ]
+    }
+  ],
+  "parses": [
+    {
+      "name": "默认解析",
+      "type": 0,
+      "url": "https://jx.xx.com"
+    }
+  ],
+  "doh": [
+    {
+      "name": "Google",
+      "url": "https://dns.google/dns-query"
+    }
+  ],
+  "flags": ["youku", "qq", "iqiyi", "letv", "sohu", "youku", "bilibili"],
+  "ads": []
+}
